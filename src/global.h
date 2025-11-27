@@ -37,18 +37,18 @@
 #define VFD_DATA_PIN            PB2
 #define VFD_DATA_R_ONLY_PORT    PINB
 // VFD Display features
-#define VFD_GRIDS               4 // Number of grids
-#define VFD_DISPLAYABLE_DIGITS  6 // Number of characters that can be displayed simultaneously
-#define VFD_SCROLL_DELAY        500 // In milliseconds
+#define VFD_GRIDS               10 // Number of grids
+#define VFD_DISPLAYABLE_DIGITS  10 // Number of characters that can be displayed simultaneously
+#define VFD_SCROLL_DELAY        66 // In milliseconds
 #define VFD_BUSY_DELAY          2.35 // In milliseconds
 // Library options
 #define ENABLE_ICON_BUFFER      0 // Enable functions and extra buffer to display icons (except spinning circle)
 
 // Fonts (files are included in ET16312N.cpp)
 // "2 chars per grid display"
-#define VFD_VARIANT_1
+// #define VFD_VARIANT_1
 // "1 char per grid display"
-// #define VFD_VARIANT_2
+#define VFD_VARIANT_3
 
 #endif // ET16312N_GLOBAL_H
 

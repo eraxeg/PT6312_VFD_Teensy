@@ -29,6 +29,9 @@ uint8_t grid_cursor;
 #elif defined(VFD_VARIANT_2)
     #include "display_variants/variant_2_font.h"
     #warning "enabled variant VFD config"
+#elif defined(VFD_VARIANT_3)
+    #include "display_variants/variant_3_font.h"
+    #warning "enabled variant 3 VFD config"
 #else
     #error "Display variant not implemented!"
 #endif
@@ -299,9 +302,9 @@ void VFD_scrollText(const char *string, void(pfunc)())
         // See VFD_busySpinningCircle() (same behavior)
         VFD_resetDisplay();
 
-        if (left_shift == 0)
-             _delay_ms(1000);
-        else
+        // if (left_shift == 0)
+            //  _delay_ms(1000);
+        // else
              _delay_ms(VFD_SCROLL_DELAY);
 
         left_shift++;
@@ -315,8 +318,8 @@ void VFD_scrollText(const char *string, void(pfunc)())
         if ((left_shift + VFD_DISPLAYABLE_DIGITS - 1) < size) {
             VFD_setGridCursor(cursor_save, false);
         }
+        // Serial.println(millis());
     }
-    _delay_ms(2000);
 }
 
 
